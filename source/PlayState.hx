@@ -8220,8 +8220,8 @@ class PlayState extends MusicBeatState
 				{
 						case 128:
 					            switchDad('bluegonal', dad.getPosition(), false);
-					            threedbg.active = false;
-					            threedbg2.active = true;
+					            threedbg.visible = false;
+					            threedbg2.visible = true;
 						    threedbg3.active = false;
 					        case 720:
 					            black = new FlxSprite().makeGraphic(FlxG.width * 2, FlxG.height * 2, FlxColor.BLACK);
@@ -8233,9 +8233,8 @@ class PlayState extends MusicBeatState
 			                            switchDad('redman', dad.getPosition(), false);
 		                        	    FlxTween.tween(black, 1, 10, {ease: FlxEase.backIn});
 					            black.alpha = 0;
-			                            threedbg.active = false;
-			                            threedbg2.active = false;
-					            threedbg3.active = true;
+			                            threedbg2.visible = false;
+					            threedbg3.visible = true;
 					        case 1072:
 					            black = new FlxSprite().makeGraphic(FlxG.width * 2, FlxG.height * 2, FlxColor.BLACK);
 					            black.screenCenter();
