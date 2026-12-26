@@ -8499,14 +8499,14 @@ class PlayState extends MusicBeatState
 						case 6016:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'happy');
-							addSplitathonChar("tristan");
+							addSplitathonChar("tristan-opponent");
 						case 7040:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'happy');
 							addSplitathonChar("bob");
 							if (!hasTriggeredDumbshit)
 							{
-								throwThatBitchInThere('bob', 'tristan');
+								throwThatBitchInThere('bob', 'tristan-opponent');
 							}
 						case 7933:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
