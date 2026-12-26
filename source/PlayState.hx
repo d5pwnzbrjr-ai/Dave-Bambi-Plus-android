@@ -8492,6 +8492,10 @@ class PlayState extends MusicBeatState
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'happy');
 							addSplitathonChar("bambi-shredder");
+						case 4784:
+							FlxG.camera.flash(FlxColor.WHITE, 1);
+							splitathonExpression('dave', 'happy');
+							addSplitathonChar("bambi-new");
 						case 6016:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'happy');
@@ -8504,17 +8508,13 @@ class PlayState extends MusicBeatState
 							{
 								throwThatBitchInThere('bob', 'tristan');
 							}
-						case 7552:
-							FlxG.camera.flash(FlxColor.WHITE, 1);
-							splitathonExpression('dave', 'what');
-							addSplitathonChar("hellbob");
 						case 7933:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'what');
 							addSplitathonChar("staten");
 							if (!hasTriggeredDumbshit)
 							{
-								throwThatBitchInThere('staten', 'hellbob');
+								throwThatBitchInThere('staten', 'bob');
 							}
 						case 10816:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
@@ -8538,10 +8538,10 @@ class PlayState extends MusicBeatState
 						case 11437:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
 							splitathonExpression('dave', 'happy');
-							addSplitathonChar("hellbob");
+							addSplitathonChar("bob");
 							if (!hasTriggeredDumbshit)
 							{
-								throwThatBitchInThere('hellbob', 'staten');
+								throwThatBitchInThere('bob', 'staten');
 							}
 						case 11518:
 							FlxG.camera.flash(FlxColor.WHITE, 1);
