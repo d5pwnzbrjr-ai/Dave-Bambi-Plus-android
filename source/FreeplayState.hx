@@ -83,6 +83,7 @@ class FreeplayState extends MusicBeatState
 		FlxColor.fromRGB(125, 64, 178), // Nebula
 		FlxColor.fromRGB(74, 81, 204), // Wacky
 		FlxColor.fromRGB(14, 17, 91), // Cosbi
+		FlxColor.fromRGB(252, 251, 53),    // schlingi
     ];
 	public static var skipSelect:Array<String> = 
 	[
@@ -219,7 +220,7 @@ class FreeplayState extends MusicBeatState
 		}
 		if (FlxG.save.data.terminalFound && !awaitingExploitation)
 		{
-			Catagories = ['dave', 'joke', 'extras', 'dave2.5', 'classic', 'cover', 'fanmade', 'terminal', 'pibby', 'cosbi', 'the_new_dave_mod'];
+			Catagories = ['dave', 'joke', 'extras', 'dave2.5', 'classic', 'cover', 'fanmade', 'terminal', 'pibby', 'cosbi', 'the_new_dave_mod', 'splitathon-2'];
 			translatedCatagory = [
 				LanguageManager.getTextString('freeplay_dave'),
 				LanguageManager.getTextString('freeplay_joke'),
@@ -231,7 +232,8 @@ class FreeplayState extends MusicBeatState
 				LanguageManager.getTextString('freeplay_terminal'),
 				LanguageManager.getTextString('freeplay_pibby'),
 				LanguageManager.getTextString('freeplay_cosbi'),
-				LanguageManager.getTextString('freeplay_the_new_dave_mod')];
+				LanguageManager.getTextString('freeplay_the_new_dave_mod'),
+			];
 		}
 
 		for (i in 0...Catagories.length)
@@ -392,6 +394,9 @@ class FreeplayState extends MusicBeatState
 				addWeek(['Indignancy'], 2, ['bambi-angey']);
 				addWeek(['Memory'], 1, ['dave']);
 				addWeek(['Bonkers'], 19, ['longnosejohn']);
+				addWeek(['PorkRind'], 26, ['schlingi']);
+			case 'splitathon-2':
+				addWeek(['Splitathon-2'], 3, ['the-duo']);
 			case 'dave2.5':
 				addWeek(['House-2.5', 'Insanity-2.5', 'Polygonized-2.5'], 1, ['dave-2.5', 'dave-annoyed-2.5', 'dave-angey-old']);
 				addWeek(['Bonus-Song-2.5'], 1, ['dave-2.5']);

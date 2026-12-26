@@ -38,6 +38,8 @@ class Character extends FlxSprite
 	
 	public var canSing:Bool = true;
 
+	public var skins:Map<String, String> = new Map<String, String>();
+
 	public function new(x:Float, y:Float, ?character:String = "bf", ?isPlayer:Bool = false)
 	{
 		super(x, y);
@@ -1470,6 +1472,185 @@ class Character extends FlxSprite
 				loadOffsetFile(curCharacter);
 
 				playAnim('idle');
+
+				case 'schlingi':
+					frames = Paths.getSparrowAtlas('porkrind/charcaters/schlingi', 'shared');
+					animation.addByPrefix('idle', 'idle', 24, false);
+					for (anim in ['left', 'down', 'up', 'right'])
+					{
+						animation.addByPrefix('sing${anim.toUpperCase()}', '${anim}0', 24, false);
+						animation.addByPrefix('sing${anim.toUpperCase()}-alt', 'alt$anim', 24, false);
+					}
+					animation.addByPrefix('death', 'death', 24, false);
+
+					globalOffset = [0, 310];
+	
+					loadOffsetFile(curCharacter + (isPlayer ? '-playable' : ''));
+	
+					barColor = FlxColor.fromRGB(252, 251, 53);
+	
+					playAnim('idle');
+
+				case 'bluegonal':
+					frames = Paths.getSparrowAtlas('porkrind/charcaters/bluegonal', 'shared');
+					animation.addByPrefix('idle', 'IDLE', 24, false);
+					for (anim in ['LEFT', 'DOWN', 'UP', 'RIGHT'])
+					{
+						animation.addByPrefix('sing${anim.toUpperCase()}', '${anim}0', 24, false);
+					}
+					animation.addByPrefix('death', 'death', 24, false);
+
+					globalOffset = [-100, 100];
+	
+					loadOffsetFile(curCharacter + (isPlayer ? '-playable' : ''));
+	
+					barColor = FlxColor.fromRGB(81, 87, 222);
+	
+					playAnim('idle');
+				case 'redman':
+					frames = Paths.getSparrowAtlas('porkrind/charcaters/redman', 'shared');
+					animation.addByPrefix('idle', 'idle', 24, false);
+					for (anim in ['left', 'down', 'up', 'right'])
+					{
+						animation.addByPrefix('sing${anim.toUpperCase()}', '${anim}0', 24, false);
+					}
+					animation.addByPrefix('death', 'death', 24, false);
+
+					globalOffset = [150, -550];
+
+					setGraphicSize(Std.int((width * 2) / furiosityScale));
+
+					loadOffsetFile(curCharacter + (isPlayer ? '-playable' : ''));
+	
+					barColor = FlxColor.fromRGB(162, 25, 23);
+	
+					playAnim('idle');
+					
+			case 'bob':
+				frames = Paths.getSparrowAtlas('characters/bob_asset');
+				animation.addByPrefix('idle', "bob_idle", 24, false);
+				animation.addByPrefix('singUP', 'bob_UP', 24, false);
+				animation.addByPrefix('singDOWN', 'bob_DOWN', 24, false);
+				animation.addByPrefix('singLEFT', 'bob_LEFT', 24, false);
+				animation.addByPrefix('singRIGHT', 'bob_RIGHT', 24, false);
+
+				barColor = FlxColor.WHITE;
+                                
+				loadOffsetFile(curCharacter);
+
+				globalOffset = [0, 350];
+
+				flipX = true;
+			
+			case 'hellbob':
+				frames = Paths.getSparrowAtlas('characters/hellbob_assets');
+				animation.addByPrefix('idle', "bobismad", 24);
+				animation.addByPrefix('singUP', 'lol', 24, false);
+				animation.addByPrefix('singDOWN', 'lol', 24, false);
+				animation.addByPrefix('singUPmiss', 'lol', 24);
+				animation.addByPrefix('singDOWNmiss', 'lol', 24);
+
+				loadOffsetFile(curCharacter);
+
+				playAnim('idle');
+
+				flipX = true;
+
+				globalOffset = [0, 350];
+
+				barColor = 0xFF00000;
+
+			case 'ron':
+				frames = Paths.getSparrowAtlas('characters/Tankman');
+				animation.addByPrefix('idle', "Idle", 24);
+				animation.addByPrefix('singUP', 'Sing Up', 24, false);
+				animation.addByPrefix('singDOWN', 'Sing Down', 24, false);
+				animation.addByPrefix('singLEFT', 'Sing Left', 24, false);
+				animation.addByPrefix('singRIGHT', 'Sing Right', 24, false);
+				animation.addByPrefix('cheer', 'Ugh', 24, false);
+				addOffset('idle');
+				addOffset("singUP", 42, 38);
+				addOffset("singLEFT", 98, -27);
+				addOffset("singRIGHT", -89, -51);
+				addOffset("singDOWN", 40, -120);
+				addOffset("cheer", 71, -40);
+
+				barColor = 0xFFffd800;
+				
+			case 'little-man':
+				frames = Paths.getSparrowAtlas('characters/Small_Guy');
+				animation.addByPrefix('idle', "idle", 24);
+				animation.addByPrefix('singUP', 'up', 24, false);
+				animation.addByPrefix('singDOWN', 'down', 24, false);
+                                animation.addByPrefix('singLEFT', 'left', 24, false);
+				animation.addByPrefix('singRIGHT', 'right', 24, false);
+
+				barColor = 0xFFFFFFF;
+				globalOffset = [0, 120];
+
+			case 'baby':
+				frames = Paths.getSparrowAtlas('characters/baby','shared');
+				animation.addByPrefix('idle', 'baby', 14);
+				animation.addByPrefix('singUP', 'up', 24);
+				animation.addByPrefix('singRIGHT', 'right', 24);
+				animation.addByPrefix('singDOWN', 'down', 24);
+				animation.addByPrefix('singLEFT', 'left', 24);
+				loadOffsetFile(curCharacter);
+				barColor = FlxColor.fromRGB(179, 255, 255);
+
+			case 'running_goblin':
+				frames = Paths.getSparrowAtlas('characters/running_goblin','shared');
+				animation.addByPrefix('idle', 'idle', 14);
+				animation.addByPrefix('singUP', 'up', 24);
+				animation.addByPrefix('singRIGHT', 'right', 24);
+				animation.addByPrefix('singDOWN', 'down', 24);
+				animation.addByPrefix('singLEFT', 'left', 24);
+				loadOffsetFile(curCharacter);
+				barColor = FlxColor.fromRGB(179, 255, 255);
+
+			case 'boss':
+				frames = Paths.getSparrowAtlas('characters/bossman','shared');
+				animation.addByPrefix('idle', 'The Boss idle dance', 14);
+				animation.addByPrefix('singUP', 'The Boss Sing note UP0', 24, false);
+				animation.addByPrefix('singLEFT', 'The Boss Sing note LEFT0', 24, false);
+				animation.addByPrefix('singRIGHT', 'The Boss Sing note RIGHT0', 24, false);
+				animation.addByPrefix('singDOWN', 'The Boss Sing note DOWN0', 24, false);
+				loadOffsetFile(curCharacter);
+				barColor = FlxColor.fromRGB(32, 35, 61);
+				globalOffset = [-200, 80];
+
+			case 'gorbini':
+				frames = Paths.getSparrowAtlas('characters/gorbini_assets', 'shared');
+				animation.addByPrefix('idle', 'gorbidle', 24, false);
+				for (anim in ['left', 'down', 'up', 'right'])
+				{
+					animation.addByPrefix('sing${anim.toUpperCase()}', 'gorb$anim', 24, false);
+				}
+				loadOffsetFile(curCharacter);
+				barColor = FlxColor.fromRGB(32, 35, 61);
+
+			case 'fishy':
+				frames = Paths.getSparrowAtlas('characters/fishyAssets');
+				animation.addByPrefix('idle', "Fish Idle", 24);
+				animation.addByPrefix('singUP', 'Fish Up Note', 24, false);
+				animation.addByPrefix('singDOWN', 'Fish Down Note', 24, false);
+                                animation.addByPrefix('singLEFT', 'Fish Left Note', 24, false);
+				animation.addByPrefix('singRIGHT', 'Fish Right Note', 24, false);
+
+				barColor = FlxColor.fromRGB(235, 135, 0);
+
+				globalOffset = [0, 390];
+				
+			case 'pewdiepie':
+				frames = Paths.getSparrowAtlas('characters/pewdiepie', 'shared');
+				animation.addByPrefix('idle', 'pewdiepie idle', 24, false);
+				for (anim in ['right', 'up', 'up', 'right'])
+				{
+					animation.addByPrefix('sing${anim.toUpperCase()}', 'pewdiepie sing $anim', 24, false);
+				}
+				loadOffsetFile(curCharacter);
+				barColor = FlxColor.fromRGB(32, 35, 61);
+
 		}
 		dance();
 
