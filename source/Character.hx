@@ -1538,8 +1538,6 @@ class Character extends FlxSprite
                                 
 				loadOffsetFile(curCharacter);
 
-				globalOffset = [0, 350];
-
 				flipX = true;
 			
 			case 'hellbob':
@@ -1555,8 +1553,6 @@ class Character extends FlxSprite
 				playAnim('idle');
 
 				flipX = true;
-
-				globalOffset = [0, 350];
 
 				barColor = 0xFF00000;
 
